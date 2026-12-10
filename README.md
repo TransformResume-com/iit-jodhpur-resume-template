@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iit-jodhpur-resume-template?ref=github)
 
-![IIT Jodhpur Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a257c2-e721-7427-91e0-815b45168470/1796793908099.webp)
+![IIT Jodhpur Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a257c2-e721-7427-91e0-815b45168470/1796793908099.webp)
 
 [Download the sample PDF](iit-jodhpur-resume-template.pdf)
 
